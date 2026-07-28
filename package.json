@@ -35,7 +35,7 @@
     "autoprefixer": "^10.4.19",
     "concurrently": "^8.2.2",
     "eslint-config-next": "^14.2.5",
-    "postcss": "^8.4.39",
+    "postcss": "^8.5.18",
     "prettier": "^3.3.2",
     "prettier-plugin-tailwindcss": "^0.6.5",
     "slice-machine-ui": "^2.2.1",
